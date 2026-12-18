@@ -1,0 +1,1328 @@
+[
+  {
+    "index": 1,
+    "id": "login",
+    "titleAr": "شاشة تسجيل الدخول",
+    "routeOrClass": "LoginScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "PIN mode toggle OK",
+    "screenshot": "qa_report/screenshots/01_login.png",
+    "status": "PASS"
+  },
+  {
+    "index": 2,
+    "id": "dashboard",
+    "titleAr": "لوحة التحكم",
+    "routeOrClass": "WorkspaceShell + DashboardScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Range toggle + QuickPeek open/Esc OK",
+    "screenshot": "qa_report/screenshots/02_dashboard.png",
+    "status": "PASS"
+  },
+  {
+    "index": 3,
+    "id": "session_lock",
+    "titleAr": "شاشة قفل الجلسة",
+    "routeOrClass": "SessionLockOverlay",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Lock overlay rendered",
+    "screenshot": "qa_report/screenshots/03_session_lock.png",
+    "status": "PASS"
+  },
+  {
+    "index": 4,
+    "id": "command_palette",
+    "titleAr": "لوحة الأوامر السريعة (Ctrl+K)",
+    "routeOrClass": "CommandPaletteOverlay",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Search + Esc close OK",
+    "screenshot": "qa_report/screenshots/04_command_palette.png",
+    "status": "PASS"
+  },
+  {
+    "index": 5,
+    "id": "mdi_floating_window",
+    "titleAr": "نافذة MDI عائمة",
+    "routeOrClass": "WorkspaceShell (MdiWindowLayer)",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Floating MDI window active",
+    "screenshot": "qa_report/screenshots/05_mdi_floating_window.png",
+    "status": "PASS"
+  },
+  {
+    "index": 6,
+    "id": "settings",
+    "titleAr": "إعدادات النظام والمظهر",
+    "routeOrClass": "settings / SettingsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Nav style toggle OK",
+    "screenshot": "qa_report/screenshots/06_settings.png",
+    "status": "PASS"
+  },
+  {
+    "index": 7,
+    "id": "products_card",
+    "titleAr": "دليل الأصناف والمنتجات",
+    "routeOrClass": "products_card / ProductsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Search OK",
+    "screenshot": "qa_report/screenshots/07_products_card.png",
+    "status": "PASS"
+  },
+  {
+    "index": 8,
+    "id": "product_editor",
+    "titleAr": "محرر الصنف (5 تبويبات)",
+    "routeOrClass": "product_editor / ProductEditorScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Tabs switch OK",
+    "screenshot": "qa_report/screenshots/08_product_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 9,
+    "id": "suppliers",
+    "titleAr": "دليل الموردين",
+    "routeOrClass": "suppliers / SuppliersScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Supplier search OK",
+    "screenshot": "qa_report/screenshots/09_suppliers.png",
+    "status": "PASS"
+  },
+  {
+    "index": 10,
+    "id": "supplierGroups",
+    "titleAr": "مجموعات الموردين",
+    "routeOrClass": "supplierGroups / PartnerGroupsTreeScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/10_supplierGroups.png",
+    "status": "PASS"
+  },
+  {
+    "index": 11,
+    "id": "customers",
+    "titleAr": "دليل العملاء",
+    "routeOrClass": "customers / CustomersScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Customer quick filter toggle OK",
+    "screenshot": "qa_report/screenshots/11_customers.png",
+    "status": "PASS"
+  },
+  {
+    "index": 12,
+    "id": "customerGroups",
+    "titleAr": "مجموعات العملاء",
+    "routeOrClass": "customerGroups / PartnerGroupsTreeScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/12_customerGroups.png",
+    "status": "PASS"
+  },
+  {
+    "index": 13,
+    "id": "partner_editor",
+    "titleAr": "محرر الشريك التجاري",
+    "routeOrClass": "partner_editor / PartnerEditorScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/13_partner_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 14,
+    "id": "warehouses",
+    "titleAr": "إدارة المخازن",
+    "routeOrClass": "warehouses / WarehousesScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/14_warehouses.png",
+    "status": "PASS"
+  },
+  {
+    "index": 15,
+    "id": "categories",
+    "titleAr": "شجرة التصنيفات والمجموعات",
+    "routeOrClass": "categories / CategoriesTreeScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Tree code search OK",
+    "screenshot": "qa_report/screenshots/15_categories.png",
+    "status": "PASS"
+  },
+  {
+    "index": 16,
+    "id": "units",
+    "titleAr": "إدارة الوحدات",
+    "routeOrClass": "units / UnitsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/16_units.png",
+    "status": "PASS"
+  },
+  {
+    "index": 17,
+    "id": "brandsTags",
+    "titleAr": "العلامات التجارية والوسوم",
+    "routeOrClass": "brandsTags / BrandsTagsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/17_brandsTags.png",
+    "status": "PASS"
+  },
+  {
+    "index": 18,
+    "id": "purchase_orders",
+    "titleAr": "سجل أوامر الشراء",
+    "routeOrClass": "purchase_orders / PurchaseOrdersScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/18_purchase_orders.png",
+    "status": "PASS"
+  },
+  {
+    "index": 19,
+    "id": "purchase_order_editor",
+    "titleAr": "محرر أمر الشراء",
+    "routeOrClass": "purchase_order_editor / PurchaseOrderEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/19_purchase_order_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 20,
+    "id": "goods_receipts",
+    "titleAr": "سندات التوريد المخزني (GRN)",
+    "routeOrClass": "goods_receipts / GoodsReceiptsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/20_goods_receipts.png",
+    "status": "PASS"
+  },
+  {
+    "index": 21,
+    "id": "goods_receipt_editor",
+    "titleAr": "محرر سند التوريد (GRN)",
+    "routeOrClass": "goods_receipt_editor / GoodsReceiptEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/21_goods_receipt_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 22,
+    "id": "purchase_invoices",
+    "titleAr": "فواتير الشراء",
+    "routeOrClass": "purchase_invoices / PurchaseInvoicesScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/22_purchase_invoices.png",
+    "status": "PASS"
+  },
+  {
+    "index": 23,
+    "id": "purchase_invoice_editor",
+    "titleAr": "محرر فاتورة الشراء",
+    "routeOrClass": "purchase_invoice_editor / PurchaseInvoiceEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/23_purchase_invoice_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 24,
+    "id": "supplier_returns",
+    "titleAr": "مرتجعات الموردين",
+    "routeOrClass": "supplier_returns / PurchaseReturnsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/24_supplier_returns.png",
+    "status": "PASS"
+  },
+  {
+    "index": 25,
+    "id": "purchase_return_editor",
+    "titleAr": "محرر مرتجع المورد",
+    "routeOrClass": "purchase_return_editor / PurchaseReturnEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/25_purchase_return_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 26,
+    "id": "pos_shift_guard",
+    "titleAr": "نقطة البيع — حارس الوردية",
+    "routeOrClass": "PosScreen (no active shift)",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "OpenShiftDialog open/Esc OK",
+    "screenshot": "qa_report/screenshots/26_pos_shift_guard.png",
+    "status": "PASS"
+  },
+  {
+    "index": 27,
+    "id": "pos_cashier",
+    "titleAr": "نقطة البيع (الكاشير)",
+    "routeOrClass": "pos_cashier / PosScreen (active shift)",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "F9 Sale/Return toggle OK",
+    "screenshot": "qa_report/screenshots/27_pos_cashier.png",
+    "status": "PASS"
+  },
+  {
+    "index": 28,
+    "id": "pos_shifts",
+    "titleAr": "سجل الورديات (Z-Report)",
+    "routeOrClass": "pos_shifts / PosShiftsHistoryScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/28_pos_shifts.png",
+    "status": "PASS"
+  },
+  {
+    "index": 29,
+    "id": "sales_invoices",
+    "titleAr": "سجل فواتير المبيعات",
+    "routeOrClass": "sales_invoices / SalesHistoryScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/29_sales_invoices.png",
+    "status": "PASS"
+  },
+  {
+    "index": 30,
+    "id": "sales_returns",
+    "titleAr": "مرتجعات المبيعات",
+    "routeOrClass": "sales_returns / SalesHistoryScreen(returnMode)",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/30_sales_returns.png",
+    "status": "PASS"
+  },
+  {
+    "index": 31,
+    "id": "promotions",
+    "titleAr": "العروض والمجلات",
+    "routeOrClass": "promotions / PromotionsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/31_promotions.png",
+    "status": "PASS"
+  },
+  {
+    "index": 32,
+    "id": "promotion_editor",
+    "titleAr": "محرر حملة العروض",
+    "routeOrClass": "promotion_editor / PromotionEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/32_promotion_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 33,
+    "id": "print_studio",
+    "titleAr": "مركز الطباعة والتيكت",
+    "routeOrClass": "print_studio / PrintStudioScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/33_print_studio.png",
+    "status": "PASS"
+  },
+  {
+    "index": 34,
+    "id": "reports_hub",
+    "titleAr": "مركز التقارير",
+    "routeOrClass": "reports_hub / ReportsHubScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Catalog search OK",
+    "screenshot": "qa_report/screenshots/34_reports_hub.png",
+    "status": "PASS"
+  },
+  {
+    "index": 35,
+    "id": "inventory_stock_report",
+    "titleAr": "تقرير أرصدة وتقييم المخازن",
+    "routeOrClass": "inventory_stock_report / InventoryStockReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 381.0,
+    "smokeResult": "Column chooser open/close OK",
+    "screenshot": "qa_report/screenshots/35_inventory_stock_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 36,
+    "id": "item_movement",
+    "titleAr": "حركة الصنف (كارت الصنف)",
+    "routeOrClass": "item_movement / ItemMovementCardScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 381.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/36_item_movement.png",
+    "status": "PASS"
+  },
+  {
+    "index": 37,
+    "id": "purchasing_documents_report",
+    "titleAr": "تقرير مستندات وحركة المشتريات",
+    "routeOrClass": "purchasing_documents_report / PurchasingDocumentsReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 381.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/37_purchasing_documents_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 38,
+    "id": "supplier_performance_report",
+    "titleAr": "تقرير مسحوبات وتارجت الموردين",
+    "routeOrClass": "supplier_performance_report / SupplierPerformanceReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 404.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/38_supplier_performance_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 39,
+    "id": "sales_analytics_report",
+    "titleAr": "تقرير المبيعات والأرباح والورديات",
+    "routeOrClass": "sales_analytics_report / SalesAnalyticsReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 405.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/39_sales_analytics_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 40,
+    "id": "stock_movement_velocity_report",
+    "titleAr": "تحليل الأصناف سريعة الحركة والراكدة",
+    "routeOrClass": "stock_movement_velocity_report / StockMovementVelocityReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 365.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/40_stock_movement_velocity_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 41,
+    "id": "transfers_waste_report",
+    "titleAr": "تقرير الهالك والتحويلات",
+    "routeOrClass": "transfers_waste_report / TransfersWasteReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 405.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/41_transfers_waste_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 42,
+    "id": "stocktake_variance_report",
+    "titleAr": "تقرير الفروق الجردية",
+    "routeOrClass": "stocktake_variance_report / StocktakeVarianceReportScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": true,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": 405.0,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/42_stocktake_variance_report.png",
+    "status": "PASS"
+  },
+  {
+    "index": 43,
+    "id": "warehouse_transfers",
+    "titleAr": "التحويل بين المخازن",
+    "routeOrClass": "warehouse_transfers / WarehouseTransfersScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/43_warehouse_transfers.png",
+    "status": "PASS"
+  },
+  {
+    "index": 44,
+    "id": "warehouse_transfer_editor",
+    "titleAr": "محرر أمر التحويل بين المخازن",
+    "routeOrClass": "warehouse_transfer_editor / WarehouseTransferEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/44_warehouse_transfer_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 45,
+    "id": "waste_adjustments",
+    "titleAr": "تسويات الهالك والتالف",
+    "routeOrClass": "waste_adjustments / WasteAdjustmentsScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/45_waste_adjustments.png",
+    "status": "PASS"
+  },
+  {
+    "index": 46,
+    "id": "waste_adjustment_editor",
+    "titleAr": "محرر تسوية الهالك والتالف",
+    "routeOrClass": "waste_adjustment_editor / WasteAdjustmentEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/46_waste_adjustment_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 47,
+    "id": "stock_count",
+    "titleAr": "الجرد الفعلي بالباركود",
+    "routeOrClass": "stock_count / StocktakesScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/47_stock_count.png",
+    "status": "PASS"
+  },
+  {
+    "index": 48,
+    "id": "stocktake_editor",
+    "titleAr": "محرر جلسة الجرد الفعلي",
+    "routeOrClass": "stocktake_editor / StocktakeEditorScreen",
+    "hasPinnedBottomFooter": true,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": 0.0
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/48_stocktake_editor.png",
+    "status": "PASS"
+  },
+  {
+    "index": 49,
+    "id": "stock_expiry_alerts",
+    "titleAr": "مركز تنبيهات الصلاحية والنواقص",
+    "routeOrClass": "stock_expiry_alerts / AlertsCenterScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/49_stock_expiry_alerts.png",
+    "status": "PASS"
+  },
+  {
+    "index": 50,
+    "id": "audit_log",
+    "titleAr": "سجل الرقابة والمراجعة",
+    "routeOrClass": "audit_log / AuditLogScreen",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/50_audit_log.png",
+    "status": "PASS"
+  },
+  {
+    "index": 51,
+    "id": "module_placeholder",
+    "titleAr": "شاشة تمهيدية للمسارات غير المنفذة",
+    "routeOrClass": "ModulePlaceholderScreen (15 registry routes)",
+    "hasPinnedBottomFooter": false,
+    "isDataReport": false,
+    "viewports": {
+      "1280x720": {
+        "errors": [],
+        "footerGap": null
+      },
+      "1920x1080": {
+        "errors": [],
+        "footerGap": null
+      },
+      "720x800": {
+        "errors": [],
+        "footerGap": null
+      }
+    },
+    "tableHeight1280": null,
+    "smokeResult": "Rendered cleanly",
+    "screenshot": "qa_report/screenshots/51_module_placeholder.png",
+    "status": "PASS"
+  }
+]

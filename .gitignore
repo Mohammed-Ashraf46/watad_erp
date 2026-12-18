@@ -1,0 +1,32 @@
+# Flutter & Dart build/tool artifacts
+**/build/
+**/.dart_tool/
+.dart_tool/
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Native Windows ephemeral generated build files
+**/windows/flutter/ephemeral/
+
+# Android Gradle cache & local artifacts
+**/.gradle/
+**/local.properties
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# IDE & OS metadata
+**/.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
